@@ -1,5 +1,3 @@
-Absoluut\! Hier is de volledige Engelse vertaling van je README, met behoud van alle Markdown-opmaak.  
----
 
 # **Prague Guide Bot 🍻**
 
