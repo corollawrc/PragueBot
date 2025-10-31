@@ -1,0 +1,3 @@
+# config.py
+
+BOT_TOKEN = "YOUR_TELEGRAM_TOKEN"
